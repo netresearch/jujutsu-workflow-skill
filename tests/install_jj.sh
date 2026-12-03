@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # install_jj.sh — Install a jj release binary (linux x86_64, musl) for CI.
 #
 # Usage: install_jj.sh <vX.Y.Z> <sha256>
