@@ -43,7 +43,7 @@ jobs:
           # GitHub records for the asset.
           - jj: latest
             sha256: ""
-    uses: netresearch/.github/.github/workflows/script-check.yml@main
+    uses: lufox-digital/.github/.github/workflows/script-check.yml@main
     permissions:
       contents: read
     with:
