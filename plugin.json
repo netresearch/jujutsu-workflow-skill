@@ -4,8 +4,8 @@
   "version": "1.1.1",
   "description": "Agent-safe version control with Jujutsu (jj): jj as the local change layer, Git as the canonical remote/PR/CI/audit interface",
   "author": {
-    "name": "Netresearch DTT GmbH",
-    "url": "https://www.netresearch.de"
+    "name": "Lufox Digital GmbH",
+    "url": "https://www.lufox.de/"
   },
   "repository": "https://github.com/netresearch/jujutsu-workflow-skill",
   "license": "(MIT AND CC-BY-SA-4.0)"

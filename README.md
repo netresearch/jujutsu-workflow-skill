@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Jujutsu Workflow
 
@@ -59,7 +59,7 @@ This skill **claims** the advantage here, **proves** it in [the evals](tests/sup
 
 ### Marketplace (recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 /plugin marketplace add netresearch/claude-code-marketplace
@@ -120,7 +120,7 @@ Contributions welcome. Open PRs for feature improvements, bug fixes, and documen
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): ownership, roles, how decisions are made and disputes resolved, and continuity.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and explicitly excluded work for the coming year.
@@ -143,8 +143,4 @@ Split licensing:
 - **Code** (scripts, workflows, configs): [MIT](LICENSE-MIT)
 - **Content** (skill definitions, documentation, references): [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)
 
----
-
-Developed and maintained by [Netresearch DTT GmbH](https://www.netresearch.de/).
-
-**Made with ❤️ for Open Source by [Netresearch](https://www.netresearch.de/)**
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)
