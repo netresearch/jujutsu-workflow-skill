@@ -3,7 +3,7 @@
 
 # zizmor (https://zizmor.sh) configuration
 #
-# Tunes zizmor to Netresearch conventions so the audit reports only
+# Tunes zizmor to Lufox conventions so the audit reports only
 # actionable findings. Third-party actions remain hash-pin enforced.
 rules:
   unpinned-uses:

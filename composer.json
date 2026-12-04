@@ -17,7 +17,7 @@
         "ai-agent-skill": "skills/jujutsu-workflow/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/jujutsu-workflow-skill/issues",
-        "source": "https://github.com/netresearch/jujutsu-workflow-skill"
+        "issues": "https://github.com/lufox-digital/jujutsu-workflow-skill/issues",
+        "source": "https://github.com/lufox-digital/jujutsu-workflow-skill"
     }
 }

@@ -64,13 +64,13 @@ remote, PR, CI, and audit interface.
 
 ## Conventions
 
-- Follows the Netresearch skill-repo standard (split MIT + CC-BY-SA-4.0 licensing,
+- Follows the Lufox skill-repo standard (split MIT + CC-BY-SA-4.0 licensing,
   reusable-workflow CI callers, no `composer.lock`).
 - All `jj` commands are verified against **jj 0.42.0** and re-verified against
   **0.43.0** and **0.46.0** with no drift (`compatibility` in SKILL.md frontmatter).
   CI (`evals.yml`) runs the eval suites and the compatibility probe on the floor
   (0.42.0) and on the newest jj release, on every PR and weekly.
-- No `agents/openai.yaml` (Netresearch house convention; OpenAI description derives from `SKILL.md`).
+- No `agents/openai.yaml` (Lufox house convention; OpenAI description derives from `SKILL.md`).
 
 ## References
 

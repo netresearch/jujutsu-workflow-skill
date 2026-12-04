@@ -89,7 +89,7 @@ skills/jujutsu-workflow/
     └── verify_handoff.sh            # final verification gate (tested)
 ```
 
-`agents/openai.yaml` is intentionally omitted (no Netresearch skill repo ships one;
+`agents/openai.yaml` is intentionally omitted (no Lufox skill repo ships one;
 the OpenAI description derives from SKILL.md).
 
 ## R2.5 Competitive positioning (evidence)
