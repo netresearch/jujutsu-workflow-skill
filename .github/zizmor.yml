@@ -12,6 +12,6 @@ rules:
         # First-party `uses:` — reusable workflows AND composite actions —
         # track @main by policy and are never SHA-pinned, so a fix propagates
         # to every consumer without a bump in dozens of repos.
-        "netresearch/*": ref-pin
+        "lufox-digital/*": ref-pin
         # Everything else must be pinned to a full commit SHA.
         "*": hash-pin
