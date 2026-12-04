@@ -8,7 +8,7 @@ compatibility: "Verified against jj 0.42.0, 0.43.0, and 0.46.0. Re-check flags w
 metadata:
   author: Lufox Digital GmbH
   version: "1.1.1"
-  repository: https://github.com/netresearch/jujutsu-workflow-skill
+  repository: https://github.com/lufox-digital/jujutsu-workflow-skill
 ---
 
 # Jujutsu Workflow

@@ -70,4 +70,4 @@ corrections and the superiority requirements); Revision 1 is preserved for histo
 ## Distribution
 
 Split licensing (MIT for code, CC-BY-SA-4.0 for content); installable via the
-Netresearch marketplace, npx/skills.sh, release download, Composer, or npm.
+Lufox marketplace, npx/skills.sh, release download, Composer, or npm.
